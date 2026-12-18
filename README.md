@@ -2,6 +2,8 @@
 
 **[直接下载最新版 ProxyBridge.exe（Windows 64 位）](https://github.com/807454213/ProxyBridge/releases/latest/download/ProxyBridge.exe)**
 
+![ProxyBridge 主界面（示例数据），显示 SSH 转发状态、Ping 延迟和连接日志](docs/images/proxybridge.png)
+
 Windows 桌面端 SSH 反向端口转发工具。远端设备可以通过 SSH 隧道使用 Windows 上的本地 HTTP 代理。支持多设备连接、断线重试、系统代理端口识别和托盘常驻。
 
 ## 构建
