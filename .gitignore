@@ -1,0 +1,10 @@
+/outputs/
+/work/
+/bin/
+/obj/
+/.vs/
+config.json
+config.json.*
+*.lnk
+*.user
+*.log
